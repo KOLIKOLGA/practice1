@@ -1,0 +1,16 @@
+#parent {
+    width: 75%;
+    height: 300px;
+}
+
+#parent li{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 12px 16px;
+}
+
+#parent li span{
+    cursor: pointer;
+    font-size: 15px;
+}
